@@ -10,6 +10,7 @@ Local-first analytical tools, CLI auditors, and AI agent skills for algorithmic 
 | [`mt5-fifo-tax-check`](https://github.com/AIPID72/mt5-fifo-tax-check) | Chronological `Decimal` FIFO trade matcher with pro-rata fee splitting and `0.00` balance reconciliation proof | Python 3.8+ (stdlib) |
 | [`futures-prop-risk-pinescript`](https://github.com/AIPID72/futures-prop-risk-pinescript) | TradingView analytical overlay for 15 CME/COMEX/NYMEX futures with Daily Loss Limit contract sizing and Stop/ATR ratio | Pine Script v5 (MPL-2.0) |
 | [`trading-overfitting-dsr-validator`](https://github.com/AIPID72/trading-overfitting-dsr-validator) | Statistical overfitting gate using Deflated Sharpe Ratio (DSR), t-stat, Ex-Top-5, bootstrap P05, and yearly consistency | Python 3.8+ (stdlib) |
+| [`mt5-vps-healthcheck-ps1`](https://github.com/AIPID72/mt5-vps-healthcheck-ps1) | Read-only terminal healthcheck for MT5/MT4 instances on Windows VPS (process state, memory, disk, basic checks) | PowerShell 5.1+ / 7+ (MIT) |
 
 ## AI Agent Skills (Agensi.io)
 
@@ -27,7 +28,8 @@ Ready-to-install skills for Claude Code and autonomous coding agents: **[AIPID S
 
 ## Free Web Checkers & Windows Desktop Suite (Microsoft Store Live `5/5`)
 
-- **Web Utilities Hub (`100%` Client-Side):** [mt5-forensics-tools.pages.dev](https://mt5-forensics-tools.pages.dev) ([MT5 Backtest Checker](https://mt5-forensics-tools.pages.dev/mt5-backtest-checker/) | [DSR Overfitting Checker](https://mt5-forensics-tools.pages.dev/dsr-overfitting-checker/))
+- **OfflineQuant Portal:** [offlinequant.com](https://offlinequant.com) ([Free Tools Catalog](https://offlinequant.com/free-tools/) | [MT5 Market Catalog](https://offlinequant.com/mt5-market/))
+- **Browser Checkers (0 KB Uploaded, Run in RAM):** [MT5 Backtest Checker](https://offlinequant.com/mt5-backtest-checker/) | [DSR & XML Overfitting Checker](https://offlinequant.com/dsr-overfitting-checker/) | [MT5 Tick CSV Inspector](https://offlinequant.com/mt5-tick-inspector/)
 
 | Windows Offline Utility (by AIPID) | Microsoft Store (Live) | Gumroad Free Fallback |
 | :--- | :--- | :--- |
