@@ -26,15 +26,17 @@ Ready-to-install skills for Claude Code and autonomous coding agents: **[AIPID S
 | **MT5 Live vs Backtest Slippage Reconciler** | One-Time (`$9`) | [agensi.io/skills/mt5-live-vs-backtest-slippage-reconciler](https://www.agensi.io/skills/mt5-live-vs-backtest-slippage-reconciler) |
 | **Python AI-Code Security & AST Forensic Gate** | One-Time (`$7`) | [agensi.io/skills/python-ai-code-security-ast-forensic-gate](https://www.agensi.io/skills/python-ai-code-security-ast-forensic-gate) |
 
-## Free Web Checkers & Windows Desktop Suite (Microsoft Store Live `5/5`)
+## Free Web Checkers & Windows Desktop Suite (Microsoft Store Live `7/7`)
 
 - **OfflineQuant Portal:** [offlinequant.com](https://offlinequant.com) ([Free Tools Catalog](https://offlinequant.com/free-tools/) | [MT5 Market Catalog](https://offlinequant.com/mt5-market/))
 - **Browser Checkers (0 KB Uploaded, Run in RAM):** [MT5 Backtest Checker](https://offlinequant.com/mt5-backtest-checker/) | [DSR & XML Overfitting Checker](https://offlinequant.com/dsr-overfitting-checker/) | [MT5 Tick CSV Inspector](https://offlinequant.com/mt5-tick-inspector/)
 
-| Windows Offline Utility (by AIPID) | Microsoft Store (Live) | Gumroad Free Fallback |
+| Windows Offline Utility (by AIPID) | Microsoft Store (Live) | Gumroad / IAP |
 | :--- | :--- | :--- |
 | **MT5/MT4 Backtest & Portfolio Forensics** | [Microsoft Store (`9P76PR240BHM`)](https://apps.microsoft.com/detail/9P76PR240BHM) | [Gumroad](https://aipid.gumroad.com/l/aipid-forensics-free) |
 | **MT4/MT5/cTrader Tax FIFO & Prop Payout Ledger** | [Microsoft Store (`9NVSWJXGX051`)](https://apps.microsoft.com/detail/9NVSWJXGX051) | [Gumroad](https://aipid.gumroad.com/l/tradetax-ledger-free) |
 | **PDF Bank Statement to XLSX & QBO Offline** | [Microsoft Store (`9P7ZL1J95X1X`)](https://apps.microsoft.com/detail/9P7ZL1J95X1X) | [Gumroad](https://aipid.gumroad.com/l/statement-reconcile-free) |
 | **Futures Backtest & Prop Firm Evaluator** | [Microsoft Store (`9NP8DQZ70T4V`)](https://apps.microsoft.com/detail/9NP8DQZ70T4V) | [Gumroad](https://aipid.gumroad.com/l/tv-futures-prop-free) |
 | **DemoForge Offline** | [Microsoft Store (`9P4XTPWSZ0N5`)](https://apps.microsoft.com/detail/9P4XTPWSZ0N5) | [Gumroad](https://aipid.gumroad.com/l/demoforge-offline-free) |
+| **MT5/MT4 Local VPS Guardian** | [Microsoft Store (`9P52TCWT1TX5`)](https://apps.microsoft.com/detail/9P52TCWT1TX5) | Free + $4.99 MS Store PRO |
+| **MT5/MT4 Tick Data & Custom Symbol Studio** | [Microsoft Store (`9P32SKBRTP9T`)](https://apps.microsoft.com/detail/9P32SKBRTP9T) | Free + $6.99 MS Store PRO |
