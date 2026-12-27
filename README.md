@@ -5,7 +5,7 @@ Every tool runs locally on Windows 10/11 or in browser RAM with zero cloud uploa
 
 - Portal: [https://offlinequant.com](https://offlinequant.com)
 - Support: `support@offlinequant.com`
-- Catalog synced: `2026-12-26`
+- Catalog synced: `2026-12-27`
 
 ## Microsoft Store Live (8/8)
 
