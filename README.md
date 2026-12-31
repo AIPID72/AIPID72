@@ -5,7 +5,7 @@ Every tool runs locally on Windows 10/11 or in browser RAM with zero cloud uploa
 
 - Portal: [https://offlinequant.com](https://offlinequant.com)
 - Support: `support@offlinequant.com`
-- Catalog synced: `2026-12-30`
+- Catalog synced: `2026-12-31`
 
 ## Microsoft Store Live (9/9)
 
@@ -21,7 +21,7 @@ Every tool runs locally on Windows 10/11 or in browser RAM with zero cloud uploa
 | MT4/MT5/cTrader Tax FIFO & Prop Payout Ledger | [9NVSWJXGX051](https://apps.microsoft.com/detail/9NVSWJXGX051?cid=gh_aipid72) | [Direct .exe](https://get.microsoft.com/installer/download/9NVSWJXGX051?cid=gh_aipid72) | `winget install 9NVSWJXGX051 -s msstore` | v1.2 | $9.99 USD Tax Year 2026 IAP | [Guide](https://offlinequant.com/tools/tax-fifo-ledger/) |
 | Futures Backtest & Prop Firm Evaluator | [9NP8DQZ70T4V](https://apps.microsoft.com/detail/9NP8DQZ70T4V?cid=gh_aipid72) | [Direct .exe](https://get.microsoft.com/installer/download/9NP8DQZ70T4V?cid=gh_aipid72) | `winget install 9NP8DQZ70T4V -s msstore` | v1.0 | EUR 19 one-time | [Guide](https://offlinequant.com/tools/tv-futures-prop-suite/) |
 
-## MQL5 Market (12/12)
+## MQL5 Market (13/13)
 
 | Product | ID | Tier | Version |
 | --- | --- | --- | --- |
@@ -37,6 +37,7 @@ Every tool runs locally on Windows 10/11 or in browser RAM with zero cloud uploa
 | [FX Majors Multicore](https://www.mql5.com/en/market/product/216942) | `216942` | FREE_EA | v1.02 |
 | [Asian Session Range Z Score Scanner](https://www.mql5.com/en/market/product/218164) | `218164` | FREE | v1.00 |
 | [Asia FX Portfolio](https://www.mql5.com/en/market/product/218703) | `218703` | PAID_EA | v2.33 |
+| [Core9 FX Portfolio](https://www.mql5.com/en/market/product/223080) | `223080` | FREE_EA | v3.00 |
 
 ## Open Python Packages (3)
 
