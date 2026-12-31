@@ -26,7 +26,7 @@ Every tool runs locally on Windows 10/11 or in browser RAM with zero cloud uploa
 | Product | ID | Tier | Version |
 | --- | --- | --- | --- |
 | [GRIA Market Regime Monitor](https://www.mql5.com/en/market/product/209354) | `209354` | FREE | - |
-| [LRP Portfolio](https://www.mql5.com/en/market/product/211118) | `211118` | PAID_EA | v4.00 |
+| [LRP Portfolio](https://www.mql5.com/en/market/product/211118) | `211118` | PAID_EA | v4.11 |
 | [Fast Local Trade Copier](https://www.mql5.com/en/market/product/211931) | `211931` | FREE | v1.01 |
 | [Stealth Prop Trade Copier](https://www.mql5.com/en/market/product/211934) | `211934` | PAID_UTIL | v1.01 |
 | [PropFirm Drawdown News Guardian](https://www.mql5.com/en/market/product/211951) | `211951` | PAID_UTIL | v1.03 |
